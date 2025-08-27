@@ -1,3 +1,7 @@
+# website intro
+This repo is for the ALP Coach website, which is modified off the Intaigent website repo.
+
+
 # intaigent website 
 This website is built using astro and tailwindcss and based from the [this theme](https://github.com/Tailus-UI/astro-theme) 
 
